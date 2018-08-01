@@ -1,4 +1,3 @@
-# Storing dotfiles with a bare git repository
 I recently found a simple way to keep my dotfiles under version control on the [atlassian developer blog]. This technique is great since according to comments on HN requires:
 > No extra tooling, no symlinks, files are tracked on a version control system, you can use different branches for different computers, you can replicate you configuration easily on new installation.
 
